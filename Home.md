@@ -1,2 +1,2 @@
-**# Welcome to the Pizza-Poppers wiki!**
-To get information on how to add various things, look here!
+** Welcome to the Pizza-Poppers wiki!**
+\nTo get information on how to add various things, look here!
